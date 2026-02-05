@@ -1,0 +1,15 @@
+body {
+    font-family: Arial;
+    background: #f4F6f8;
+    padding: 30px;
+} 
+
+table {
+    border-collapse: collapse;
+    width: 50%;
+}
+
+td, th {
+    border: 1px solid #ccc;
+    padding: 10px;
+}
